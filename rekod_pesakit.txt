@@ -1,0 +1,16 @@
+REKOD PESAKIT LAMA
+
+Pesakit 1
+Berat: 60 kg
+Tinggi: 1.65 meter
+BMI: 22.04
+
+Pesakit 2
+Berat: 70 kg
+Tinggi: 1.70 meter
+BMI: 24.22
+
+Pesakit 3
+Berat: 55 kg
+Tinggi: 1.60 meter
+BMI: 21.48
